@@ -45,6 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
+- [feat(backend): refresh queue runtime with heartbeat and periodic reaper (#258)](https://github.com/raymanguino/six7swe/pull/260) <sub>2026-11-26</sub>
+- [feat(backend): refresh queue storage on refresh_status (#257)](https://github.com/raymanguino/six7swe/pull/259) <sub>2026-11-26</sub>
+- [feat(backend): scraper worker service with its own database role (#243)](https://github.com/raymanguino/six7swe/pull/255) <sub>2026-11-25</sub>
+- [fix(backend): harden db:secure grants and runtime role cleanup (#248)](https://github.com/raymanguino/six7swe/pull/250) <sub>2026-11-24</sub>
+- [docs: correct the runtime database role rollout (#247)](https://github.com/raymanguino/six7swe/pull/249) <sub>2026-11-24</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
