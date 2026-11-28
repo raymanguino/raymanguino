@@ -45,11 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
-- [feat(backend): refresh queue runtime with heartbeat and periodic reaper (#258)](https://github.com/raymanguino/six7swe/pull/260) <sub>2026-11-26</sub>
-- [feat(backend): refresh queue storage on refresh_status (#257)](https://github.com/raymanguino/six7swe/pull/259) <sub>2026-11-26</sub>
-- [feat(backend): scraper worker service with its own database role (#243)](https://github.com/raymanguino/six7swe/pull/255) <sub>2026-11-25</sub>
-- [fix(backend): harden db:secure grants and runtime role cleanup (#248)](https://github.com/raymanguino/six7swe/pull/250) <sub>2026-11-24</sub>
-- [docs: correct the runtime database role rollout (#247)](https://github.com/raymanguino/six7swe/pull/249) <sub>2026-11-24</sub>
+- [refactor(frontend): keep the job hunter and supabase-js out of the landing bundle (#251)](https://github.com/raymanguino/six7swe/pull/269) <sub>2026-11-27</sub>
+- [docs: refreshes run on the scraper worker (#264)](https://github.com/raymanguino/six7swe/pull/268) <sub>2026-11-27</sub>
+- [feat(backend): the API only queues refreshes; no Chrome in the API (#263)](https://github.com/raymanguino/six7swe/pull/267) <sub>2026-11-27</sub>
+- [feat(backend): the scraper worker runs queued refreshes (#262)](https://github.com/raymanguino/six7swe/pull/266) <sub>2026-11-27</sub>
+- [feat(backend): one-hour limit and status messages for queued refreshes (#261)](https://github.com/raymanguino/six7swe/pull/265) <sub>2026-11-27</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
