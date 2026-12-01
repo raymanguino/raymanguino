@@ -45,11 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
-- [docs(qa): QA agent handover: status, what is left, and the phase 1 routine](https://github.com/raymanguino/six7swe/pull/200) <sub>2026-11-29</sub>
+- [fix(railway): pin the backend PORT and domains to the live port 3000 (#291)](https://github.com/raymanguino/six7swe/pull/292) <sub>2026-11-30</sub>
+- [feat: stable public address for the profile MCP and advertise it on the landing page (#206)](https://github.com/raymanguino/six7swe/pull/290) <sub>2026-11-30</sub>
+- [fix(qa): name every new public route in the one public-route finding (prompt v7)](https://github.com/raymanguino/six7swe/pull/289) <sub>2026-11-30</sub>
+- [feat(qa): review prompt v6 - cap findings on unseen code, a new public route is minor](https://github.com/raymanguino/six7swe/pull/275) <sub>2026-11-30</sub>
 - [fix(backend): skip auth token verification on public routes (#252)](https://github.com/raymanguino/six7swe/pull/270) <sub>2026-11-28</sub>
-- [refactor(frontend): keep the job hunter and supabase-js out of the landing bundle (#251)](https://github.com/raymanguino/six7swe/pull/269) <sub>2026-11-27</sub>
-- [docs: refreshes run on the scraper worker (#264)](https://github.com/raymanguino/six7swe/pull/268) <sub>2026-11-27</sub>
-- [feat(backend): the API only queues refreshes; no Chrome in the API (#263)](https://github.com/raymanguino/six7swe/pull/267) <sub>2026-11-27</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
