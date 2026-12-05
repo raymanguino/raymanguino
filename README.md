@@ -45,11 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
+- [feat(job-hunt): build the retrieval query from a posting's extracted requirements](https://github.com/raymanguino/six7swe/pull/299) <sub>2026-12-04</sub>
 - [fix(knowledge,backend): show the underlying cause when startup fails](https://github.com/raymanguino/six7swe/pull/297) <sub>2026-12-02</sub>
 - [feat(knowledge): optional rerank stage in retrieval (Cohere Rerank)](https://github.com/raymanguino/six7swe/pull/293) <sub>2026-12-02</sub>
 - [fix(railway): pin the backend PORT and domains to the live port 3000 (#291)](https://github.com/raymanguino/six7swe/pull/292) <sub>2026-11-30</sub>
 - [feat: stable public address for the profile MCP and advertise it on the landing page (#206)](https://github.com/raymanguino/six7swe/pull/290) <sub>2026-11-30</sub>
-- [fix(qa): name every new public route in the one public-route finding (prompt v7)](https://github.com/raymanguino/six7swe/pull/289) <sub>2026-11-30</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
