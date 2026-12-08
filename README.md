@@ -45,11 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
-- [feat(job-hunt): build the retrieval query from a posting's extracted requirements](https://github.com/raymanguino/six7swe/pull/299) <sub>2026-12-04</sub>
-- [fix(knowledge,backend): show the underlying cause when startup fails](https://github.com/raymanguino/six7swe/pull/297) <sub>2026-12-02</sub>
-- [feat(knowledge): optional rerank stage in retrieval (Cohere Rerank)](https://github.com/raymanguino/six7swe/pull/293) <sub>2026-12-02</sub>
-- [fix(railway): pin the backend PORT and domains to the live port 3000 (#291)](https://github.com/raymanguino/six7swe/pull/292) <sub>2026-11-30</sub>
-- [feat: stable public address for the profile MCP and advertise it on the landing page (#206)](https://github.com/raymanguino/six7swe/pull/290) <sub>2026-11-30</sub>
+- [feat(job-hunt): search LinkedIn with each profile's filters (#325)](https://github.com/raymanguino/six7swe/pull/328) <sub>2026-12-07</sub>
+- [feat(job-hunt): search LinkedIn with each profile's filters (#325)](https://github.com/raymanguino/six7swe/pull/327) <sub>2026-12-07</sub>
+- [feat(job-hunt): profile search filter columns and migration (#324)](https://github.com/raymanguino/six7swe/pull/326) <sub>2026-12-07</sub>
+- [feat(portfolio): rate limit the public /fitcheck route](https://github.com/raymanguino/six7swe/pull/323) <sub>2026-12-07</sub>
+- [fix(job-hunt): report which page LinkedIn served when the search shows no job cards](https://github.com/raymanguino/six7swe/pull/321) <sub>2026-12-07</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
