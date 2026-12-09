@@ -45,11 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
-- [feat(job-hunt): search LinkedIn with each profile's filters (#325)](https://github.com/raymanguino/six7swe/pull/328) <sub>2026-12-07</sub>
-- [feat(job-hunt): search LinkedIn with each profile's filters (#325)](https://github.com/raymanguino/six7swe/pull/327) <sub>2026-12-07</sub>
-- [feat(job-hunt): profile search filter columns and migration (#324)](https://github.com/raymanguino/six7swe/pull/326) <sub>2026-12-07</sub>
-- [feat(portfolio): rate limit the public /fitcheck route](https://github.com/raymanguino/six7swe/pull/323) <sub>2026-12-07</sub>
-- [fix(job-hunt): report which page LinkedIn served when the search shows no job cards](https://github.com/raymanguino/six7swe/pull/321) <sub>2026-12-07</sub>
+- [feat(job-hunt): index refresh_status by profile and cap keyword length (#335)](https://github.com/raymanguino/six7swe/pull/345) <sub>2026-12-08</sub>
+- [feat(frontend): show the running or last refresh when a profile is opened (#332)](https://github.com/raymanguino/six7swe/pull/344) <sub>2026-12-08</sub>
+- [feat(job-hunt): read a profile's latest refresh (#331)](https://github.com/raymanguino/six7swe/pull/341) <sub>2026-12-08</sub>
+- [feat(frontend): create and edit profiles with filters on the profiles page (#333)](https://github.com/raymanguino/six7swe/pull/342) <sub>2026-12-08</sub>
+- [fix(db): revoke default function EXECUTE from anon and authenticated in the lockdown](https://github.com/raymanguino/six7swe/pull/339) <sub>2026-12-08</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
