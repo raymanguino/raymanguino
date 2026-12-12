@@ -45,11 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
-- [feat(job-hunt): index refresh_status by profile and cap keyword length (#335)](https://github.com/raymanguino/six7swe/pull/345) <sub>2026-12-08</sub>
-- [feat(frontend): show the running or last refresh when a profile is opened (#332)](https://github.com/raymanguino/six7swe/pull/344) <sub>2026-12-08</sub>
-- [feat(job-hunt): read a profile's latest refresh (#331)](https://github.com/raymanguino/six7swe/pull/341) <sub>2026-12-08</sub>
-- [feat(frontend): create and edit profiles with filters on the profiles page (#333)](https://github.com/raymanguino/six7swe/pull/342) <sub>2026-12-08</sub>
-- [fix(db): revoke default function EXECUTE from anon and authenticated in the lockdown](https://github.com/raymanguino/six7swe/pull/339) <sub>2026-12-08</sub>
+- [feat(job-hunt): show and pick named geoIds in the profile form and list (#362)](https://github.com/raymanguino/six7swe/pull/364) <sub>2026-12-11</sub>
+- [feat(job-hunt): geo_locations table and routes for named geoIds (#361)](https://github.com/raymanguino/six7swe/pull/363) <sub>2026-12-11</sub>
+- [refactor(frontend): type apiRequest responses and share a Chip component (#336)](https://github.com/raymanguino/six7swe/pull/359) <sub>2026-12-11</sub>
+- [feat(job-hunt): load more than the first batch of LinkedIn search results (#351)](https://github.com/raymanguino/six7swe/pull/358) <sub>2026-12-11</sub>
+- [feat(job-hunt): show seniority level and employment type on matches (#354)](https://github.com/raymanguino/six7swe/pull/357) <sub>2026-12-11</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
