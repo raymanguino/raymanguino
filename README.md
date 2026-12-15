@@ -45,11 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
-- [feat(job-hunt): show and pick named geoIds in the profile form and list (#362)](https://github.com/raymanguino/six7swe/pull/364) <sub>2026-12-11</sub>
-- [feat(job-hunt): geo_locations table and routes for named geoIds (#361)](https://github.com/raymanguino/six7swe/pull/363) <sub>2026-12-11</sub>
-- [refactor(frontend): type apiRequest responses and share a Chip component (#336)](https://github.com/raymanguino/six7swe/pull/359) <sub>2026-12-11</sub>
-- [feat(job-hunt): load more than the first batch of LinkedIn search results (#351)](https://github.com/raymanguino/six7swe/pull/358) <sub>2026-12-11</sub>
-- [feat(job-hunt): show seniority level and employment type on matches (#354)](https://github.com/raymanguino/six7swe/pull/357) <sub>2026-12-11</sub>
+- [feat(job-hunt): load up to ~250 LinkedIn results per refresh](https://github.com/raymanguino/six7swe/pull/405) <sub>2026-12-14</sub>
+- [feat(job-hunt): list a profile's matches best score first](https://github.com/raymanguino/six7swe/pull/403) <sub>2026-12-14</sub>
+- [fix(job-hunt): let the worker role delete excluded profile_jobs matches](https://github.com/raymanguino/six7swe/pull/401) <sub>2026-12-14</sub>
+- [fix(job-hunt): load the first LinkedIn search page from the guest endpoint](https://github.com/raymanguino/six7swe/pull/399) <sub>2026-12-14</sub>
+- [fix(fitcheck): refund the daily-cap unit when the client aborts before any model call](https://github.com/raymanguino/six7swe/pull/397) <sub>2026-12-14</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
