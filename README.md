@@ -45,11 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
+- [docs: add docs/decisions.md with the high-value decision records](https://github.com/raymanguino/six7swe/pull/441) <sub>2026-12-18</sub>
+- [docs: move DEPLOYMENT.md to docs/deployment.md and update every reference](https://github.com/raymanguino/six7swe/pull/439) <sub>2026-12-18</sub>
+- [docs: rewrite docs/qa-agent.md for the advisory (comment-only) state](https://github.com/raymanguino/six7swe/pull/438) <sub>2026-12-17</sub>
+- [docs: add the docs/ index and move SETUP.md to docs/setup.md](https://github.com/raymanguino/six7swe/pull/436) <sub>2026-12-17</sub>
 - [feat(job-hunt): load up to ~250 LinkedIn results per refresh](https://github.com/raymanguino/six7swe/pull/405) <sub>2026-12-14</sub>
-- [feat(job-hunt): list a profile's matches best score first](https://github.com/raymanguino/six7swe/pull/403) <sub>2026-12-14</sub>
-- [fix(job-hunt): let the worker role delete excluded profile_jobs matches](https://github.com/raymanguino/six7swe/pull/401) <sub>2026-12-14</sub>
-- [fix(job-hunt): load the first LinkedIn search page from the guest endpoint](https://github.com/raymanguino/six7swe/pull/399) <sub>2026-12-14</sub>
-- [fix(fitcheck): refund the daily-cap unit when the client aborts before any model call](https://github.com/raymanguino/six7swe/pull/397) <sub>2026-12-14</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
