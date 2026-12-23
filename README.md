@@ -45,11 +45,11 @@ flowchart LR
 ### 📦 Recently shipped in six7swe
 
 <!-- SHIPPED:START -->
-- [docs: move the job hunter into docs/job-hunter.md and fix stale facts](https://github.com/raymanguino/six7swe/pull/445) <sub>2026-12-21</sub>
-- [docs: replace the incident write-up with the security model in docs/security.md](https://github.com/raymanguino/six7swe/pull/444) <sub>2026-12-21</sub>
-- [docs: add docs/rag-pipeline.md (ingestion, retrieval, reranker, eval set)](https://github.com/raymanguino/six7swe/pull/440) <sub>2026-12-18</sub>
-- [docs: add docs/decisions.md with the high-value decision records](https://github.com/raymanguino/six7swe/pull/441) <sub>2026-12-18</sub>
-- [docs: move DEPLOYMENT.md to docs/deployment.md and update every reference](https://github.com/raymanguino/six7swe/pull/439) <sub>2026-12-18</sub>
+- [fix(knowledge): keep query strings out of request logs](https://github.com/raymanguino/six7swe/pull/475) <sub>2026-12-23</sub>
+- [fix: mask secrets before truncating in redactSecrets](https://github.com/raymanguino/six7swe/pull/474) <sub>2026-12-23</sub>
+- [fix(deploy): pin NODE_ENV=production for the backend and refuse AUTH_DEV_BYPASS at startup](https://github.com/raymanguino/six7swe/pull/473) <sub>2026-12-23</sub>
+- [fix(chat): raise retrieval timeout above the rerank timeout](https://github.com/raymanguino/six7swe/pull/472) <sub>2026-12-23</sub>
+- [fix(contact): rate limit the public POST /contact route](https://github.com/raymanguino/six7swe/pull/471) <sub>2026-12-22</sub>
 <!-- SHIPPED:END -->
 
 ### 🛠️ Also building
